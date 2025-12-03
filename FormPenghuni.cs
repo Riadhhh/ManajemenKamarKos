@@ -220,5 +220,15 @@ namespace KamarKos
             LoadKamar();
             TampilData();
         }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblNama_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

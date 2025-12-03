@@ -10,6 +10,9 @@
     <Compile Update="FormPenghuni.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="FormRegister.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="LoginForm.cs">
       <SubType>Form</SubType>
     </Compile>

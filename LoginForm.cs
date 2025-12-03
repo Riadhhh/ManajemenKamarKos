@@ -24,7 +24,6 @@ namespace KamarKos
 
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
-
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
@@ -66,6 +65,16 @@ namespace KamarKos
         }
 
         private void LoginForm_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtUsername_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panelLogin_Paint(object sender, PaintEventArgs e)
         {
 
         }

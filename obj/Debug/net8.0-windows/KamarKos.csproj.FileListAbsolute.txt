@@ -33,3 +33,5 @@ D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\refint\KamarKos.d
 D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.pdb
 D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.genruntimeconfig.cache
 D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\ref\KamarKos.dll
+D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.Properties.Resources.resources
+D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.sourcelink.json

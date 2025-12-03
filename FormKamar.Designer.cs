@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormKamar));
             label1 = new Label();
             lblKode = new Label();
             txtKodeKamar = new TextBox();
@@ -43,7 +44,11 @@
             btnHapus = new Button();
             btnBersih = new Button();
             btnBack = new Button();
+            label2 = new Label();
+            panel1 = new Panel();
+            label4 = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvKamar).BeginInit();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // label1
@@ -51,63 +56,69 @@
             label1.AutoSize = true;
             label1.Location = new Point(338, 24);
             label1.Name = "label1";
-            label1.Size = new Size(151, 25);
+            label1.Size = new Size(0, 25);
             label1.TabIndex = 0;
-            label1.Text = "Form Data Kamar";
             // 
             // lblKode
             // 
             lblKode.AutoSize = true;
-            lblKode.Location = new Point(65, 108);
+            lblKode.ForeColor = Color.FromArgb(44, 62, 80);
+            lblKode.Location = new Point(64, 109);
             lblKode.Name = "lblKode";
-            lblKode.Size = new Size(108, 25);
+            lblKode.Size = new Size(193, 25);
             lblKode.TabIndex = 1;
-            lblKode.Text = "Kode Kamar";
+            lblKode.Text = "Masukkan Kode Kamar";
             // 
             // txtKodeKamar
             // 
-            txtKodeKamar.Location = new Point(191, 108);
+            txtKodeKamar.Location = new Point(11, 34);
+            txtKodeKamar.Multiline = true;
             txtKodeKamar.Name = "txtKodeKamar";
-            txtKodeKamar.Size = new Size(150, 31);
+            txtKodeKamar.Size = new Size(646, 45);
             txtKodeKamar.TabIndex = 2;
             txtKodeKamar.TextChanged += txtKodeKamar_TextChanged;
             // 
             // lblNama
             // 
             lblNama.AutoSize = true;
-            lblNama.Location = new Point(65, 165);
+            lblNama.ForeColor = Color.FromArgb(44, 62, 80);
+            lblNama.Location = new Point(11, 84);
             lblNama.Name = "lblNama";
-            lblNama.Size = new Size(114, 25);
+            lblNama.Size = new Size(199, 25);
             lblNama.TabIndex = 3;
-            lblNama.Text = "Nama Kamar";
+            lblNama.Text = "Masukkan Nama Kamar";
             // 
             // txtNamaKamar
             // 
-            txtNamaKamar.Location = new Point(191, 162);
+            txtNamaKamar.Location = new Point(11, 111);
+            txtNamaKamar.Multiline = true;
             txtNamaKamar.Name = "txtNamaKamar";
-            txtNamaKamar.Size = new Size(150, 31);
+            txtNamaKamar.Size = new Size(646, 42);
             txtNamaKamar.TabIndex = 4;
             // 
             // lblHarga
             // 
             lblHarga.AutoSize = true;
-            lblHarga.Location = new Point(65, 227);
+            lblHarga.ForeColor = Color.FromArgb(44, 62, 80);
+            lblHarga.Location = new Point(11, 159);
             lblHarga.Name = "lblHarga";
-            lblHarga.Size = new Size(60, 25);
+            lblHarga.Size = new Size(102, 25);
             lblHarga.TabIndex = 5;
-            lblHarga.Text = "Harga";
+            lblHarga.Text = "Total Harga";
             // 
             // txtHarga
             // 
-            txtHarga.Location = new Point(191, 227);
+            txtHarga.Location = new Point(11, 185);
+            txtHarga.Multiline = true;
             txtHarga.Name = "txtHarga";
-            txtHarga.Size = new Size(150, 31);
+            txtHarga.Size = new Size(646, 42);
             txtHarga.TabIndex = 6;
             // 
             // lblStatus
             // 
             lblStatus.AutoSize = true;
-            lblStatus.Location = new Point(65, 290);
+            lblStatus.ForeColor = Color.FromArgb(44, 62, 80);
+            lblStatus.Location = new Point(11, 253);
             lblStatus.Name = "lblStatus";
             lblStatus.Size = new Size(60, 25);
             lblStatus.TabIndex = 7;
@@ -117,95 +128,142 @@
             // 
             cmbStatus.FormattingEnabled = true;
             cmbStatus.Items.AddRange(new object[] { "Kosong", "Terisi" });
-            cmbStatus.Location = new Point(172, 290);
+            cmbStatus.Location = new Point(77, 252);
             cmbStatus.Name = "cmbStatus";
-            cmbStatus.Size = new Size(182, 33);
+            cmbStatus.Size = new Size(580, 33);
             cmbStatus.TabIndex = 8;
             // 
             // dgvKamar
             // 
             dgvKamar.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvKamar.Location = new Point(392, 98);
+            dgvKamar.Location = new Point(54, 491);
             dgvKamar.Name = "dgvKamar";
             dgvKamar.RowHeadersWidth = 62;
-            dgvKamar.Size = new Size(360, 225);
+            dgvKamar.Size = new Size(684, 128);
             dgvKamar.TabIndex = 9;
             dgvKamar.CellContentClick += dgvKamar_CellContentClick;
             // 
             // btnTambah
             // 
-            btnTambah.Location = new Point(91, 379);
+            btnTambah.BackColor = Color.FromArgb(44, 62, 80);
+            btnTambah.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTambah.ForeColor = Color.White;
+            btnTambah.Location = new Point(11, 322);
             btnTambah.Name = "btnTambah";
-            btnTambah.Size = new Size(112, 34);
+            btnTambah.Size = new Size(126, 45);
             btnTambah.TabIndex = 10;
             btnTambah.Text = "Tambah";
-            btnTambah.UseVisualStyleBackColor = true;
+            btnTambah.UseVisualStyleBackColor = false;
             btnTambah.Click += btnTambah_Click;
             // 
             // btnEdit
             // 
-            btnEdit.Location = new Point(229, 379);
+            btnEdit.BackColor = Color.FromArgb(44, 62, 80);
+            btnEdit.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnEdit.ForeColor = Color.White;
+            btnEdit.Location = new Point(186, 322);
             btnEdit.Name = "btnEdit";
-            btnEdit.Size = new Size(112, 34);
+            btnEdit.Size = new Size(119, 45);
             btnEdit.TabIndex = 11;
             btnEdit.Text = "Edit";
-            btnEdit.UseVisualStyleBackColor = true;
+            btnEdit.UseVisualStyleBackColor = false;
             btnEdit.Click += btnEdit_Click;
             // 
             // btnHapus
             // 
-            btnHapus.Location = new Point(377, 379);
+            btnHapus.BackColor = Color.FromArgb(44, 62, 80);
+            btnHapus.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnHapus.ForeColor = Color.White;
+            btnHapus.Location = new Point(358, 322);
             btnHapus.Name = "btnHapus";
-            btnHapus.Size = new Size(112, 34);
+            btnHapus.Size = new Size(125, 45);
             btnHapus.TabIndex = 12;
             btnHapus.Text = "Hapus";
-            btnHapus.UseVisualStyleBackColor = true;
+            btnHapus.UseVisualStyleBackColor = false;
             btnHapus.Click += btnHapus_Click;
             // 
             // btnBersih
             // 
-            btnBersih.Location = new Point(528, 379);
+            btnBersih.BackColor = Color.FromArgb(44, 62, 80);
+            btnBersih.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnBersih.ForeColor = Color.White;
+            btnBersih.Location = new Point(537, 322);
             btnBersih.Name = "btnBersih";
-            btnBersih.Size = new Size(112, 34);
+            btnBersih.Size = new Size(118, 45);
             btnBersih.TabIndex = 13;
             btnBersih.Text = "Bersih";
-            btnBersih.UseVisualStyleBackColor = true;
+            btnBersih.UseVisualStyleBackColor = false;
             btnBersih.Click += btnBersih_Click;
             // 
             // btnBack
             // 
-            btnBack.Location = new Point(27, 12);
+            btnBack.Image = (Image)resources.GetObject("btnBack.Image");
+            btnBack.Location = new Point(15, 17);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(112, 34);
+            btnBack.Size = new Size(30, 34);
             btnBack.TabIndex = 17;
-            btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
             btnBack.Click += btnBack_Click;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.FromArgb(44, 62, 80);
+            label2.Location = new Point(54, 9);
+            label2.Name = "label2";
+            label2.Size = new Size(171, 38);
+            label2.TabIndex = 18;
+            label2.Text = "Room Form";
+            label2.Click += label2_Click;
+            // 
+            // panel1
+            // 
+            panel1.Controls.Add(txtKodeKamar);
+            panel1.Controls.Add(txtNamaKamar);
+            panel1.Controls.Add(btnTambah);
+            panel1.Controls.Add(btnBersih);
+            panel1.Controls.Add(lblNama);
+            panel1.Controls.Add(lblStatus);
+            panel1.Controls.Add(btnHapus);
+            panel1.Controls.Add(lblHarga);
+            panel1.Controls.Add(btnEdit);
+            panel1.Controls.Add(txtHarga);
+            panel1.Controls.Add(cmbStatus);
+            panel1.Location = new Point(54, 104);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(684, 380);
+            panel1.TabIndex = 19;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.ForeColor = Color.FromArgb(107, 114, 128);
+            label4.Location = new Point(58, 47);
+            label4.Name = "label4";
+            label4.Size = new Size(207, 25);
+            label4.TabIndex = 20;
+            label4.Text = "Informasi tentang kamar";
             // 
             // FormKamar
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = Color.White;
+            ClientSize = new Size(800, 637);
+            Controls.Add(label4);
+            Controls.Add(label2);
             Controls.Add(btnBack);
-            Controls.Add(btnBersih);
-            Controls.Add(btnHapus);
-            Controls.Add(btnEdit);
-            Controls.Add(btnTambah);
             Controls.Add(dgvKamar);
-            Controls.Add(cmbStatus);
-            Controls.Add(lblStatus);
-            Controls.Add(txtHarga);
-            Controls.Add(lblHarga);
-            Controls.Add(txtNamaKamar);
-            Controls.Add(lblNama);
-            Controls.Add(txtKodeKamar);
             Controls.Add(lblKode);
             Controls.Add(label1);
+            Controls.Add(panel1);
             Name = "FormKamar";
             Text = "FormKamar";
             Load += FormKamar_Load_1;
             ((System.ComponentModel.ISupportInitialize)dgvKamar).EndInit();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -227,5 +285,8 @@
         private Button btnHapus;
         private Button btnBersih;
         private Button btnBack;
+        private Label label2;
+        private Panel panel1;
+        private Label label4;
     }
 }

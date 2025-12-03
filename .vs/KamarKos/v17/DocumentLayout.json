@@ -3,48 +3,64 @@
   "WorkspaceRootPath": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|D:\\SEMESTER 5\\Visual Program\\KamarKos\\formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\koneksi\\koneksidatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:koneksi\\koneksidatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|D:\\SEMESTER 5\\Visual Program\\KamarKos\\formkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formpenghuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formpenghuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|D:\\SEMESTER 5\\Visual Program\\KamarKos\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|D:\\SEMESTER 5\\Visual Program\\KamarKos\\formpenghuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formpenghuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|D:\\SEMESTER 5\\Visual Program\\KamarKos\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|D:\\SEMESTER 5\\Visual Program\\KamarKos\\formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|D:\\SEMESTER 5\\Visual Program\\KamarKos\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formpenghuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formpenghuni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formpembayaran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formkamar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\formkamar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:formkamar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|d:\\semester 5\\visual program\\kamarkos\\koneksi\\koneksidatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{107D3340-B522-450B-87F6-B4D38D673A7C}|KamarKos.csproj|solutionrelative:koneksi\\koneksidatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,7 +70,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -66,58 +82,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FormKamar.cs",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormKamar.cs",
-              "RelativeDocumentMoniker": "FormKamar.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormKamar.cs",
-              "RelativeToolTip": "FormKamar.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "FormRegister.cs",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormRegister.cs",
+              "RelativeDocumentMoniker": "FormRegister.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormRegister.cs",
+              "RelativeToolTip": "FormRegister.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-14T01:22:44.612Z",
+              "WhenOpened": "2025-12-03T08:43:39.245Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FormPembayaran.cs [Design]",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs",
-              "RelativeDocumentMoniker": "FormPembayaran.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs [Design]",
-              "RelativeToolTip": "FormPembayaran.cs [Design]",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T15:35:51.136Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FormPembayaran.cs",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs",
-              "RelativeDocumentMoniker": "FormPembayaran.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs",
-              "RelativeToolTip": "FormPembayaran.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAANIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-14T00:57:33.88Z",
+              "WhenOpened": "2025-11-13T04:50:46.458Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "KoneksiDatabase.cs",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\Koneksi\\KoneksiDatabase.cs",
-              "RelativeDocumentMoniker": "Koneksi\\KoneksiDatabase.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\Koneksi\\KoneksiDatabase.cs",
-              "RelativeToolTip": "Koneksi\\KoneksiDatabase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T04:48:20.743Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "FormKamar.cs [Design]",
               "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormKamar.cs",
               "RelativeDocumentMoniker": "FormKamar.cs",
@@ -129,16 +120,38 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "FormPenghuni.cs",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPenghuni.cs",
-              "RelativeDocumentMoniker": "FormPenghuni.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPenghuni.cs",
-              "RelativeToolTip": "FormPenghuni.cs",
-              "ViewState": "AgIAALIAAAAAAAAAAAAlwOAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "FormRegister.cs [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormRegister.cs",
+              "RelativeDocumentMoniker": "FormRegister.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormRegister.cs [Design]",
+              "RelativeToolTip": "FormRegister.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T15:29:25.918Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-03T08:28:40.295Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:44:50.122Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainMenuForm.cs [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "MainMenuForm.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\MainMenuForm.cs [Design]",
+              "RelativeToolTip": "MainMenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:11:07.357Z"
             },
             {
               "$type": "Document",
@@ -154,50 +167,98 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "LoginForm.cs",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs",
-              "RelativeDocumentMoniker": "LoginForm.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs",
-              "RelativeToolTip": "LoginForm.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAWwEQAAAAJAAAAAAAAAA==",
+              "Title": "FormPembayaran.cs [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs",
+              "RelativeDocumentMoniker": "FormPembayaran.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs [Design]",
+              "RelativeToolTip": "FormPembayaran.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T04:50:46.458Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-13T15:35:51.136Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "LoginForm.cs [Design]",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs",
-              "RelativeDocumentMoniker": "LoginForm.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.cs [Design]",
-              "RelativeToolTip": "LoginForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T04:44:50.122Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
               "Title": "MainMenuForm.cs",
               "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\MainMenuForm.cs",
               "RelativeDocumentMoniker": "MainMenuForm.cs",
               "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\MainMenuForm.cs",
               "RelativeToolTip": "MainMenuForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAC4AAAAAAAAAAIA3wEgAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T05:13:46.604Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-13T05:13:46.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormPenghuni.cs",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPenghuni.cs",
+              "RelativeDocumentMoniker": "FormPenghuni.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPenghuni.cs",
+              "RelativeToolTip": "FormPenghuni.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAnwKEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:29:25.918Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "MainMenuForm.cs [Design]",
-              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\MainMenuForm.cs",
-              "RelativeDocumentMoniker": "MainMenuForm.cs",
-              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\MainMenuForm.cs [Design]",
-              "RelativeToolTip": "MainMenuForm.cs [Design]",
+              "Title": "FormPembayaran.cs",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs",
+              "RelativeDocumentMoniker": "FormPembayaran.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormPembayaran.cs",
+              "RelativeToolTip": "FormPembayaran.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAWwA8BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T05:11:07.357Z"
+              "WhenOpened": "2025-11-14T00:57:33.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormKamar.cs",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormKamar.cs",
+              "RelativeDocumentMoniker": "FormKamar.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormKamar.cs",
+              "RelativeToolTip": "FormKamar.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAvwNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:22:44.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormKamar.Designer.cs",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormKamar.Designer.cs",
+              "RelativeDocumentMoniker": "FormKamar.Designer.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\FormKamar.Designer.cs",
+              "RelativeToolTip": "FormKamar.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:44:55.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.resx",
+              "RelativeDocumentMoniker": "LoginForm.resx",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\LoginForm.resx",
+              "RelativeToolTip": "LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-26T09:11:02.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "KoneksiDatabase.cs",
+              "DocumentMoniker": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\Koneksi\\KoneksiDatabase.cs",
+              "RelativeDocumentMoniker": "Koneksi\\KoneksiDatabase.cs",
+              "ToolTip": "D:\\SEMESTER 5\\Visual Program\\KamarKos\\Koneksi\\KoneksiDatabase.cs",
+              "RelativeToolTip": "Koneksi\\KoneksiDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:48:20.743Z"
             }
           ]
         }
