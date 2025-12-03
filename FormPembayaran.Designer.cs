@@ -250,6 +250,7 @@
             Controls.Add(dgvPembayaran);
             Controls.Add(panel1);
             Name = "FormPembayaran";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FormPembayaran";
             Load += FormPembayaran_Load;
             ((System.ComponentModel.ISupportInitialize)dgvPembayaran).EndInit();

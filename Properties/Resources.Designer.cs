@@ -59,5 +59,35 @@ namespace KamarKos.Properties {
                 resourceCulture = value;
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _20251203_170735_0000 {
+            get {
+                object obj = ResourceManager.GetObject("20251203_170735_0000", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _20251203_170735_00001 {
+            get {
+                object obj = ResourceManager.GetObject("20251203_170735_00001", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2025_12_03_at_16_56_41_35c1c87e {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2025-12-03 at 16.56.41_35c1c87e", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

@@ -278,6 +278,7 @@
             Controls.Add(dgvPenghuni);
             Controls.Add(panel1);
             Name = "FormPenghuni";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FormPenghuni";
             Load += FormPenghuni_Load_1;
             ((System.ComponentModel.ISupportInitialize)dgvPenghuni).EndInit();

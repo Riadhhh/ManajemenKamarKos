@@ -40,6 +40,9 @@
             checkBox1 = new CheckBox();
             label5 = new Label();
             panelLogin = new Panel();
+            lblRegister = new Label();
+            label7 = new Label();
+            label6 = new Label();
             label3 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panelLogin.SuspendLayout();
@@ -163,6 +166,9 @@
             // panelLogin
             // 
             panelLogin.BackColor = Color.FromArgb(234, 243, 250);
+            panelLogin.Controls.Add(lblRegister);
+            panelLogin.Controls.Add(label7);
+            panelLogin.Controls.Add(label6);
             panelLogin.Controls.Add(btnExit);
             panelLogin.ForeColor = Color.FromArgb(234, 243, 250);
             panelLogin.Location = new Point(1, 1);
@@ -170,6 +176,38 @@
             panelLogin.Size = new Size(799, 453);
             panelLogin.TabIndex = 11;
             panelLogin.Paint += panelLogin_Paint;
+            // 
+            // lblRegister
+            // 
+            lblRegister.AutoSize = true;
+            lblRegister.BackColor = Color.FromArgb(234, 243, 250);
+            lblRegister.Font = new Font("Segoe UI", 6F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblRegister.ForeColor = Color.FromArgb(107, 114, 128);
+            lblRegister.Location = new Point(634, 306);
+            lblRegister.Name = "lblRegister";
+            lblRegister.Size = new Size(110, 15);
+            lblRegister.TabIndex = 12;
+            lblRegister.Text = "Already Registered?";
+            lblRegister.Click += lblRegister_Click;
+            lblRegister.MouseEnter += lblRegister_MouseEnter;
+            lblRegister.MouseLeave += lblRegister_MouseLeave;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Location = new Point(611, 134);
+            label7.Name = "label7";
+            label7.Size = new Size(0, 25);
+            label7.TabIndex = 8;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(212, 408);
+            label6.Name = "label6";
+            label6.Size = new Size(59, 25);
+            label6.TabIndex = 7;
+            label6.Text = "label6";
             // 
             // label3
             // 
@@ -206,6 +244,7 @@
             Load += LoginForm_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             panelLogin.ResumeLayout(false);
+            panelLogin.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -224,5 +263,8 @@
         private Label label5;
         private Panel panelLogin;
         private Label label3;
+        private Label label6;
+        private Label lblRegister;
+        private Label label7;
     }
 }

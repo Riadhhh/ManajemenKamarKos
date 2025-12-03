@@ -259,6 +259,7 @@
             Controls.Add(label1);
             Controls.Add(panel1);
             Name = "FormKamar";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FormKamar";
             Load += FormKamar_Load_1;
             ((System.ComponentModel.ISupportInitialize)dgvKamar).EndInit();

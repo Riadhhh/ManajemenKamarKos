@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KamarKos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+53b58e7e14b7302036730d5352998befbceff847")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4e06dddabef1a6b588d995104670529094280e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("KamarKos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KamarKos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

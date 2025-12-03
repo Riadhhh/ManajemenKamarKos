@@ -335,6 +335,7 @@
             ForeColor = Color.FromArgb(250, 250, 250);
             Margin = new Padding(3, 2, 3, 2);
             Name = "MainMenuForm";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "MainMenuForm";
             Load += MainMenuForm_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();

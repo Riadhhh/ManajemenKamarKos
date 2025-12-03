@@ -78,5 +78,22 @@ namespace KamarKos
         {
 
         }
+
+        private void lblRegister_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            FormRegister register = new FormRegister();
+            register.Show();
+        }
+        private void lblRegister_MouseEnter(object sender, EventArgs e)
+        {
+            lblRegister.ForeColor = Color.Red;
+        }
+
+        private void lblRegister_MouseLeave(object sender, EventArgs e)
+        {
+            lblRegister.ForeColor = Color.Blue;
+        }
+
     }
 }

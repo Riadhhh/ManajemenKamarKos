@@ -35,3 +35,4 @@ D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.genrunti
 D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\ref\KamarKos.dll
 D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.Properties.Resources.resources
 D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.sourcelink.json
+D:\SEMESTER 5\Visual Program\KamarKos\obj\Debug\net8.0-windows\KamarKos.FormRegister.resources
