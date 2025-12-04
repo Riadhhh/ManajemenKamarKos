@@ -12,12 +12,12 @@ using KamarKos.Koneksi;
 
 namespace KamarKos
 {
+
     public partial class FormPembayaran : Form
     {
         MySqlConnection conn;
         MySqlCommand cmd;
         MySqlDataAdapter adapter;
-
         KoneksiDatabase konn = new KoneksiDatabase();
         MainMenuForm menuUtama;
         public FormPembayaran(MainMenuForm menu)
@@ -94,8 +94,11 @@ namespace KamarKos
                 adapter = new MySqlDataAdapter(
                     @"SELECT p.id_pembayaran AS ID,
                      h.nama AS Nama_Penghuni,
+                     h.id_penghuni AS id_penghuni,
+                     k.id_kamar AS id_kamar,
                      k.nama_kamar AS Nama_Kamar,
-                     p.status AS Status
+                     p.status AS Status,
+                     p.tanggal_pembayaran AS Tanggal_Pembayaran
               FROM pembayaran p
               JOIN penghuni h ON p.id_penghuni = h.id_penghuni
               JOIN kamar k ON p.id_kamar = k.id_kamar
@@ -122,12 +125,13 @@ namespace KamarKos
                 conn.Open();
 
                 cmd = new MySqlCommand(
-                    @"INSERT INTO pembayaran (id_penghuni, id_kamar, status) 
-              VALUES (@penghuni, @kamar, @status)", conn);
+                    @"INSERT INTO pembayaran (id_penghuni, id_kamar, status, tanggal_pembayaran) 
+              VALUES (@penghuni, @kamar, @status, @tanggal)", conn);
 
                 cmd.Parameters.AddWithValue("@penghuni", cmbPenghuni.SelectedValue);
                 cmd.Parameters.AddWithValue("@kamar", cmbKamar.SelectedValue);
                 cmd.Parameters.AddWithValue("@status", cmbStatus.Text);
+                cmd.Parameters.AddWithValue("@tanggal", dtpTanggalPembayaran.Value);
 
                 cmd.ExecuteNonQuery();
 
@@ -147,17 +151,41 @@ namespace KamarKos
         {
             if (e.RowIndex >= 0)
             {
+                var row = dgvPembayaran.Rows[e.RowIndex];
+
+                // ID Pembayaran
                 txtIDPembayaran.Text =
-                    dgvPembayaran.Rows[e.RowIndex].Cells[0].Value.ToString();
+                    row.Cells[0].Value == DBNull.Value || row.Cells[0].Value == null
+                    ? ""
+                    : row.Cells[0].Value.ToString();
 
+                // Nama Penghuni
                 cmbPenghuni.Text =
-                    dgvPembayaran.Rows[e.RowIndex].Cells[1].Value.ToString();
+                    row.Cells[1].Value == DBNull.Value || row.Cells[1].Value == null
+                    ? ""
+                    : row.Cells[1].Value.ToString();
 
+                // Nama Kamar
                 cmbKamar.Text =
-                    dgvPembayaran.Rows[e.RowIndex].Cells[2].Value.ToString();
+                    row.Cells[2].Value == DBNull.Value || row.Cells[2].Value == null
+                    ? ""
+                    : row.Cells[2].Value.ToString();
 
+                // Status Pembayaran
                 cmbStatus.Text =
-                    dgvPembayaran.Rows[e.RowIndex].Cells[3].Value.ToString();
+                    row.Cells[3].Value == DBNull.Value || row.Cells[3].Value == null
+                    ? ""
+                    : row.Cells[3].Value.ToString();
+
+                // Tanggal Pembayaran
+                if (row.Cells[4].Value == DBNull.Value || row.Cells[4].Value == null || row.Cells[4].Value.ToString() == "")
+                {
+                    dtpTanggalPembayaran.Value = DateTime.Now;   // default jika NULL
+                }
+                else
+                {
+                    dtpTanggalPembayaran.Value = Convert.ToDateTime(row.Cells[4].Value);
+                }
             }
         }
         private void BtnEdit_Click(object sender, EventArgs e)
@@ -177,12 +205,14 @@ namespace KamarKos
                     @"UPDATE pembayaran SET 
                 id_penghuni=@penghuni,
                 id_kamar=@kamar,
-                status=@status
-              WHERE id_pembayaran=@id", conn);
+                status=@status,
+                tanggal_pembayaran=@tanggal
+                WHERE id_pembayaran=@id", conn);
 
                 cmd.Parameters.AddWithValue("@penghuni", cmbPenghuni.SelectedValue);
                 cmd.Parameters.AddWithValue("@kamar", cmbKamar.SelectedValue);
                 cmd.Parameters.AddWithValue("@status", cmbStatus.Text);
+                cmd.Parameters.AddWithValue("@tanggal", dtpTanggalPembayaran.Value);
                 cmd.Parameters.AddWithValue("@id", txtIDPembayaran.Text);
 
                 cmd.ExecuteNonQuery();
@@ -244,6 +274,7 @@ namespace KamarKos
             cmbPenghuni.SelectedIndex = 0;
             cmbKamar.SelectedIndex = 0;
             cmbStatus.SelectedIndex = -1;
+            dtpTanggalPembayaran.Value = DateTime.Now;
         }
 
         private void btnBack_Click(object sender, EventArgs e)
@@ -254,7 +285,7 @@ namespace KamarKos
 
         private void FormPembayaran_Load(object sender, EventArgs e)
         {
-
+            dtpTanggalPembayaran.Value = DateTime.Now;
         }
 
         private void txtIDPembayaran_TextChanged(object sender, EventArgs e)

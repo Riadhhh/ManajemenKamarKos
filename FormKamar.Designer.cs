@@ -234,6 +234,7 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(684, 380);
             panel1.TabIndex = 19;
+            panel1.Paint += panel1_Paint;
             // 
             // label4
             // 

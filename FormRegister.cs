@@ -118,5 +118,10 @@ namespace KamarKos
         {
 
         }
+
+        private void txtConfirmPassword_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

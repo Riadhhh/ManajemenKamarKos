@@ -39,9 +39,9 @@
             btnRegister = new Button();
             btnBack = new Button();
             panel1 = new Panel();
+            label6 = new Label();
             pictureBox1 = new PictureBox();
             label5 = new Label();
-            label6 = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
@@ -110,6 +110,7 @@
             txtConfirmPassword.Name = "txtConfirmPassword";
             txtConfirmPassword.Size = new Size(390, 42);
             txtConfirmPassword.TabIndex = 11;
+            txtConfirmPassword.TextChanged += txtConfirmPassword_TextChanged;
             // 
             // label4
             // 
@@ -165,6 +166,17 @@
             panel1.TabIndex = 19;
             panel1.Paint += panel1_Paint;
             // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.BackColor = Color.FromArgb(234, 243, 250);
+            label6.ForeColor = Color.FromArgb(107, 114, 128);
+            label6.Location = new Point(426, 76);
+            label6.Name = "label6";
+            label6.Size = new Size(219, 25);
+            label6.TabIndex = 21;
+            label6.Text = "Create Your Account Here!";
+            // 
             // pictureBox1
             // 
             pictureBox1.Image = Properties.Resources._20251203_170735_00001;
@@ -189,17 +201,6 @@
             label5.Text = "Register to Your Account";
             label5.Click += label5_Click;
             // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.BackColor = Color.FromArgb(234, 243, 250);
-            label6.ForeColor = Color.FromArgb(107, 114, 128);
-            label6.Location = new Point(426, 76);
-            label6.Name = "label6";
-            label6.Size = new Size(219, 25);
-            label6.TabIndex = 21;
-            label6.Text = "Create Your Account Here!";
-            // 
             // FormRegister
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -209,6 +210,7 @@
             Controls.Add(label1);
             Controls.Add(panel1);
             Name = "FormRegister";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "FormRegister";
             Load += FormRegister_Load;
             panel1.ResumeLayout(false);
